@@ -4,7 +4,7 @@ spring:
     url: jdbc:mysql://localhost:3306/book_manage_system?useSSL=false&serverTimezone=Asia/Shanghai
     driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
-    password: yourpassword
+    password: 5201314
   servlet:
     multipart:
       enabled: true
